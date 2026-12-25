@@ -1,4 +1,4 @@
-# matl [![Build Status](https://travis-ci.org/plicease/App-matl.svg)](http://travis-ci.org/plicease/App-matl)
+# matl ![CIP2](https://github.com/plicease/App-matl/workflows/CIP2/badge.svg)
 
 Perl mathy REPL
 
