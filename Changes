@@ -1,6 +1,7 @@
-Revision history for {{$dist->name}}},
+Revision history for {{$dist->name}}
 
 {{$NEXT}}
+  - Blank lines no longer replace the previous line's result
   - Release is now automated with a GitHub Actions workflow
 
 0.02      2020-09-21 02:48:19 -0600
