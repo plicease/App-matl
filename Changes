@@ -1,6 +1,7 @@
 Revision history for {{$dist->name}}},
 
 {{$NEXT}}
+  - Release is now automated with a GitHub Actions workflow
 
 0.02      2020-09-21 02:48:19 -0600
   - Remove extra line with exceptions.
